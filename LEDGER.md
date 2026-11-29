@@ -430,6 +430,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 420 | 2026-11-28 | Kamal Khatwani | Work (99%) on #401: Pick the open-source tools that make up TOPC's whole brain | 8,910 | provisional | https://github.com/kamal0808/topc/pull/192 |
 | 421 | 2026-11-29 | Kamal Khatwani | Idea (1%) for topc-tasks#405: Get the Mac mini's free disk back to 20 GB after it filled up again | 4 | provisional | https://github.com/topc-social/topc-tasks/issues/405 |
 | 422 | 2026-11-29 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#405: Get the Mac mini's free disk back to 20 GB after it filled up again | 346 | provisional | https://github.com/topc-social/topc-tasks/issues/405 |
+| 423 | 2026-11-29 | Kamal Khatwani | Idea (1%) for topc-tasks#408: Check who already helps people find a plus one for events | 18 | provisional | https://github.com/topc-social/topc-tasks/issues/408 |
+| 424 | 2026-11-29 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#408: Check who already helps people find a plus one for events | 1,782 | provisional | https://github.com/topc-social/topc-tasks/issues/408 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
