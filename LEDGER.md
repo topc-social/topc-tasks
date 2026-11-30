@@ -440,6 +440,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 430 | 2026-11-30 | Kamal Khatwani | Work (99%) on #411: An approved Reddit reply goes up instead of failing at the comment box | 792 | provisional | https://github.com/kamal0808/topc/pull/199 |
 | 431 | 2026-11-30 | Kamal Khatwani | Idea (1%) for topc-tasks#406: Approve outreach comments in Slack and have the mini post them | 90 | provisional | https://github.com/topc-social/topc-tasks/issues/406 |
 | 432 | 2026-11-30 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#406: Approve outreach comments in Slack and have the mini post them | 8,910 | provisional | https://github.com/topc-social/topc-tasks/issues/406 |
+| 433 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #413: Learn how others hire and grow AI agents, before TOPC hires its first | 40 | provisional | https://github.com/kamal0808/topc/pull/201 |
+| 434 | 2026-11-30 | Kamal Khatwani | Work (99%) on #413: Learn how others hire and grow AI agents, before TOPC hires its first | 3,960 | provisional | https://github.com/kamal0808/topc/pull/201 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
