@@ -434,6 +434,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 424 | 2026-11-29 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#408: Check who already helps people find a plus one for events | 1,782 | provisional | https://github.com/topc-social/topc-tasks/issues/408 |
 | 425 | 2026-11-29 | Kamal Khatwani | Idea (1%) for #410: The CMO remembers what happened and what Kamal told it | 27 | provisional | https://github.com/kamal0808/topc/pull/198 |
 | 426 | 2026-11-29 | Kamal Khatwani | Work (99%) on #410: The CMO remembers what happened and what Kamal told it | 2,673 | provisional | https://github.com/kamal0808/topc/pull/198 |
+| 427 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #412: The CMO talks to Kamal like a teammate, not a bot | 12 | provisional | https://github.com/kamal0808/topc/pull/200 |
+| 428 | 2026-11-30 | Kamal Khatwani | Work (99%) on #412: The CMO talks to Kamal like a teammate, not a bot | 1,188 | provisional | https://github.com/kamal0808/topc/pull/200 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
