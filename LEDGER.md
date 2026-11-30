@@ -450,6 +450,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 440 | 2026-11-30 | Kamal Khatwani | Work (99%) on #416: /mail and the Chief of Staff use the one /founderbot | 346 | provisional | https://github.com/kamal0808/topc/pull/205 |
 | 441 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #418: The CMO stops promising a redraft that never comes | 4 | provisional | https://github.com/kamal0808/topc/pull/207 |
 | 442 | 2026-11-30 | Kamal Khatwani | Work (99%) on #418: The CMO stops promising a redraft that never comes | 346 | provisional | https://github.com/kamal0808/topc/pull/207 |
+| 443 | 2026-12-01 | Kamal Khatwani | Idea (1%) for topc-tasks#425: Plan weekly hours and income so TOPC work can continue | 18 | provisional | https://github.com/topc-social/topc-tasks/issues/425 |
+| 444 | 2026-12-01 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#425: Plan weekly hours and income so TOPC work can continue | 1,782 | provisional | https://github.com/topc-social/topc-tasks/issues/425 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
