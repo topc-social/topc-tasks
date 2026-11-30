@@ -442,6 +442,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 432 | 2026-11-30 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#406: Approve outreach comments in Slack and have the mini post them | 8,910 | provisional | https://github.com/topc-social/topc-tasks/issues/406 |
 | 433 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #413: Learn how others hire and grow AI agents, before TOPC hires its first | 40 | provisional | https://github.com/kamal0808/topc/pull/201 |
 | 434 | 2026-11-30 | Kamal Khatwani | Work (99%) on #413: Learn how others hire and grow AI agents, before TOPC hires its first | 3,960 | provisional | https://github.com/kamal0808/topc/pull/201 |
+| 435 | 2026-11-30 | Kamal Khatwani | Idea (1%) for #414: The new CMO reads TOPC's brain and brings its own diagnosis | 12 | provisional | https://github.com/kamal0808/topc/pull/202 |
+| 436 | 2026-11-30 | Kamal Khatwani | Work (99%) on #414: The new CMO reads TOPC's brain and brings its own diagnosis | 1,188 | provisional | https://github.com/kamal0808/topc/pull/202 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
