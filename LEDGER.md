@@ -454,6 +454,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 444 | 2026-12-01 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#425: Plan weekly hours and income so TOPC work can continue | 1,782 | provisional | https://github.com/topc-social/topc-tasks/issues/425 |
 | 445 | 2026-12-01 | Kamal Khatwani | Idea (1%) for #427: The CMO sees its own Reddit comment after posting it | 8 | provisional | https://github.com/kamal0808/topc/pull/213 |
 | 446 | 2026-12-01 | Kamal Khatwani | Work (99%) on #427: The CMO sees its own Reddit comment after posting it | 792 | provisional | https://github.com/kamal0808/topc/pull/213 |
+| 447 | 2026-12-01 | Kamal Khatwani | Idea (1%) for topc-tasks#407: Give the CMO its own Slack account that works through the day | 40 | provisional | https://github.com/topc-social/topc-tasks/issues/407 |
+| 448 | 2026-12-01 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#407: Give the CMO its own Slack account that works through the day | 3,960 | provisional | https://github.com/kamal0808/topc/pull/203 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
