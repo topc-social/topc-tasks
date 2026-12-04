@@ -464,6 +464,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 454 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#430: LinkedIn messages waiting on you show up in /mail | 792 | provisional | https://github.com/kamal0808/topc/pull/215 |
 | 455 | 2026-12-05 | Kamal Khatwani | Idea (1%) for topc-tasks#441: Brief for a first call with a Pune founder who has a shift-staffing idea | 18 | provisional | https://github.com/topc-social/topc-tasks/issues/441 |
 | 456 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#441: Brief for a first call with a Pune founder who has a shift-staffing idea | 1,782 | provisional | https://github.com/topc-social/topc-tasks/issues/441 |
+| 457 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #431: A daily ping with who is waiting on you, LinkedIn included | 27 | provisional | https://github.com/kamal0808/topc/pull/216 |
+| 458 | 2026-12-05 | Kamal Khatwani | Work (99%) on #431: A daily ping with who is waiting on you, LinkedIn included | 2,673 | provisional | https://github.com/kamal0808/topc/pull/216 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
