@@ -470,6 +470,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 460 | 2026-12-05 | Kamal Khatwani | Work (99%) on #444: Make the CMO agent write from real people, proven skills and Kamal's voice | 1,188 | provisional | https://github.com/kamal0808/topc/pull/219 |
 | 461 | 2026-12-05 | Kamal Khatwani | Idea (1%) for topc-tasks#452: Put Zero Browser on Ideato as an idea and a project | 6 | provisional | https://github.com/topc-social/topc-tasks/issues/452 |
 | 462 | 2026-12-05 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#452: Put Zero Browser on Ideato as an idea and a project | 544 | provisional | https://github.com/topc-social/topc-tasks/issues/452 |
+| 463 | 2026-12-09 | Kamal Khatwani | Idea (1%) for #472: Let Kamal's brains share public facts, keep private ones private | 27 | provisional | https://github.com/kamal0808/topc/pull/239 |
+| 464 | 2026-12-09 | Kamal Khatwani | Work (99%) on #472: Let Kamal's brains share public facts, keep private ones private | 2,673 | provisional | https://github.com/kamal0808/topc/pull/239 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
