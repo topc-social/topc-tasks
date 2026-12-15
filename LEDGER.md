@@ -474,6 +474,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 464 | 2026-12-09 | Kamal Khatwani | Work (99%) on #472: Let Kamal's brains share public facts, keep private ones private | 2,673 | provisional | https://github.com/kamal0808/topc/pull/239 |
 | 465 | 2026-12-09 | Kamal Khatwani | Idea (1%) for #473: Let Kamal's assistant ask TOPC's agent instead of reading its brain | 12 | provisional | https://github.com/kamal0808/topc/pull/240 |
 | 466 | 2026-12-09 | Kamal Khatwani | Work (99%) on #473: Let Kamal's assistant ask TOPC's agent instead of reading its brain | 1,188 | provisional | https://github.com/kamal0808/topc/pull/240 |
+| 467 | 2026-12-16 | Kamal Khatwani | Idea (1%) for #485: Research: open-source ways to give AI a map of a real room | 18 | provisional | https://github.com/kamal0808/topc/pull/248 |
+| 468 | 2026-12-16 | Kamal Khatwani | Work (99%) on #485: Research: open-source ways to give AI a map of a real room | 1,782 | provisional | https://github.com/kamal0808/topc/pull/248 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
