@@ -476,6 +476,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 466 | 2026-12-09 | Kamal Khatwani | Work (99%) on #473: Let Kamal's assistant ask TOPC's agent instead of reading its brain | 1,188 | provisional | https://github.com/kamal0808/topc/pull/240 |
 | 467 | 2026-12-16 | Kamal Khatwani | Idea (1%) for #485: Research: open-source ways to give AI a map of a real room | 18 | provisional | https://github.com/kamal0808/topc/pull/248 |
 | 468 | 2026-12-16 | Kamal Khatwani | Work (99%) on #485: Research: open-source ways to give AI a map of a real room | 1,782 | provisional | https://github.com/kamal0808/topc/pull/248 |
+| 469 | 2026-12-16 | Kamal Khatwani | Idea (1%) for topc-tasks#488: Mac mini stops refusing SSH when old connections pile up | 12 | provisional | https://github.com/topc-social/topc-tasks/issues/488 |
+| 470 | 2026-12-16 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#488: Mac mini stops refusing SSH when old connections pile up | 1,188 | provisional | https://github.com/topc-social/topc-tasks/issues/488 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
