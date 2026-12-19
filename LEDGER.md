@@ -482,6 +482,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 472 | 2026-12-16 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#487: Answer Claude's requests with your fingerprint on phone or Mac | 2,673 | provisional | https://github.com/topc-social/topc-tasks/issues/487 |
 | 473 | 2026-12-18 | Kamal Khatwani | Idea (1%) for #495: LinkedIn post: two-minute drone delivery from the balcony | 6 | provisional | https://github.com/kamal0808/topc/pull/250 |
 | 474 | 2026-12-18 | Kamal Khatwani | Work (99%) on #495: LinkedIn post: two-minute drone delivery from the balcony | 544 | provisional | https://github.com/kamal0808/topc/pull/250 |
+| 475 | 2026-12-20 | Kamal Khatwani | Idea (1%) for #499: Ramu asks TOPC's and career's agents through one ask tool, under a share policy | 12 | provisional | https://github.com/kamal0808/topc/pull/253 |
+| 476 | 2026-12-20 | Kamal Khatwani | Work (99%) on #499: Ramu asks TOPC's and career's agents through one ask tool, under a share policy | 1,188 | provisional | https://github.com/kamal0808/topc/pull/253 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
