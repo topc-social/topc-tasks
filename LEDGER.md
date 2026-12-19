@@ -484,6 +484,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 474 | 2026-12-18 | Kamal Khatwani | Work (99%) on #495: LinkedIn post: two-minute drone delivery from the balcony | 544 | provisional | https://github.com/kamal0808/topc/pull/250 |
 | 475 | 2026-12-20 | Kamal Khatwani | Idea (1%) for #499: Ramu asks TOPC's and career's agents through one ask tool, under a share policy | 12 | provisional | https://github.com/kamal0808/topc/pull/253 |
 | 476 | 2026-12-20 | Kamal Khatwani | Work (99%) on #499: Ramu asks TOPC's and career's agents through one ask tool, under a share policy | 1,188 | provisional | https://github.com/kamal0808/topc/pull/253 |
+| 477 | 2026-12-20 | Kamal Khatwani | Idea (1%) for #500: Each brain gets its own locked server, so sessions see only their brain | 27 | provisional | https://github.com/kamal0808/topc/pull/254 |
+| 478 | 2026-12-20 | Kamal Khatwani | Work (99%) on #500: Each brain gets its own locked server, so sessions see only their brain | 2,673 | provisional | https://github.com/kamal0808/topc/pull/254 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
