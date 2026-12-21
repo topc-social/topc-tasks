@@ -486,6 +486,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 476 | 2026-12-20 | Kamal Khatwani | Work (99%) on #499: Ramu asks TOPC's and career's agents through one ask tool, under a share policy | 1,188 | provisional | https://github.com/kamal0808/topc/pull/253 |
 | 477 | 2026-12-20 | Kamal Khatwani | Idea (1%) for #500: Each brain gets its own locked server, so sessions see only their brain | 27 | provisional | https://github.com/kamal0808/topc/pull/254 |
 | 478 | 2026-12-20 | Kamal Khatwani | Work (99%) on #500: Each brain gets its own locked server, so sessions see only their brain | 2,673 | provisional | https://github.com/kamal0808/topc/pull/254 |
+| 479 | 2026-12-21 | Kamal Khatwani | Idea (1%) for #502: One private Kamal brain; work agents read only its career notes | 40 | provisional | https://github.com/kamal0808/topc/pull/256 |
+| 480 | 2026-12-21 | Kamal Khatwani | Work (99%) on #502: One private Kamal brain; work agents read only its career notes | 3,960 | provisional | https://github.com/kamal0808/topc/pull/256 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
