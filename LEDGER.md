@@ -492,6 +492,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 482 | 2026-12-21 | Kamal Khatwani | Work (99%) on #504: The CMO grows revenue for every TOPC project, not one number | 1,188 | provisional | https://github.com/kamal0808/topc/pull/258 |
 | 483 | 2026-12-21 | Kamal Khatwani | Idea (1%) for topc-tasks#506: Swap 3 expiring Claude keys for no-expiry ones (Shaadi, Chess, Billmobi) | 12 | provisional | https://github.com/topc-social/topc-tasks/issues/506 |
 | 484 | 2026-12-21 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#506: Swap 3 expiring Claude keys for no-expiry ones (Shaadi, Chess, Billmobi) | 1,188 | provisional | https://github.com/topc-social/topc-tasks/issues/506 |
+| 485 | 2026-12-24 | Kamal Khatwani | Idea (1%) for topc-tasks#517: Live mouse pointer on the mini when viewed from the tablet | 8 | provisional | https://github.com/topc-social/topc-tasks/issues/517 |
+| 486 | 2026-12-24 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#517: Live mouse pointer on the mini when viewed from the tablet | 792 | provisional | https://github.com/topc-social/topc-tasks/issues/517 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
