@@ -496,6 +496,8 @@ Kamal's past work on TOPC is row 1, so later rows are a real slice and not the w
 | 486 | 2026-12-24 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#517: Live mouse pointer on the mini when viewed from the tablet | 792 | provisional | https://github.com/topc-social/topc-tasks/issues/517 |
 | 487 | 2026-12-26 | Kamal Khatwani | Idea (1%) for #521: The CMO bot stops drafting LinkedIn posts | 4 | provisional | https://github.com/kamal0808/topc/pull/264 |
 | 488 | 2026-12-26 | Kamal Khatwani | Work (99%) on #521: The CMO bot stops drafting LinkedIn posts | 346 | provisional | https://github.com/kamal0808/topc/pull/264 |
+| 489 | 2026-12-31 | Kamal Khatwani | Idea (1%) for topc-tasks#516: Stop long Claude chats from losing detail by compacting too early | 16 | provisional | https://github.com/topc-social/topc-tasks/issues/516 |
+| 490 | 2026-12-31 | Kamal Khatwani (via Claude) | Work (99%) on topc-tasks#516: Stop long Claude chats from losing detail by compacting too early | 1,584 | provisional | https://github.com/kamal0808/topc/pull/245 |
 
 ## Row 21 breakdown (rate card v2, 2026-10-10)
 
